@@ -1,0 +1,21 @@
+data/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.playwright-cli/
+build/
+release-info/
+.app_secret
+installed.json
+app-crons.json
+
+# Local configuration, credentials, and generated runtime files.
+.env
+.env.*
+!.env.example
+config.local.json
+private-config.json
+*.pyc
+node_modules
+.DS_Store

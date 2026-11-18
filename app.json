@@ -1,0 +1,52 @@
+{
+  "name": "virtual-working-engineer",
+  "displayName": "Virtual Working Engineer",
+  "version": "0.1.17",
+  "description": "Proof of concept: Microsoft 365 briefs, separate chat and channel attention, reviewed group-chat leaving, email triage and meeting responses. Saved choices, calendar capacity limits and approved inbox cleanup. Runs on demand with existing Microsoft sign-in.",
+  "author": "Kiro Crew Maintainers",
+  "tags": [
+    "productivity",
+    "email",
+    "teams",
+    "sharepoint",
+    "onedrive"
+  ],
+  "permissions": {
+    "api": [
+      "/api/apps/virtual-working-engineer",
+      "/api/apps/virtual-working-engineer/*",
+      "/api/stt/transcribe"
+    ],
+    "network": true,
+    "storage": true,
+    "spawn": true
+  },
+  "agents": [
+    "agents/vwe-assistant.json"
+  ],
+  "skills": [
+    "skills/vwe-workflows"
+  ],
+  "backend": {
+    "hooks": {
+      "routes": "backend.routes:register_routes",
+      "on_startup": "backend.hooks:on_startup",
+      "on_shutdown": "backend.hooks:on_shutdown"
+    }
+  },
+  "ui": {
+    "entry": "index.mjs",
+    "pages": [
+      {
+        "route": "/apps/virtual-working-engineer",
+        "label": "Working Engineer",
+        "iconUrl": "icon.svg"
+      }
+    ]
+  },
+  "setup": {
+    "onInstall": "bash scripts/install.sh",
+    "onEnable": "bash scripts/install.sh",
+    "onEnableTimeout": 300
+  }
+}

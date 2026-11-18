@@ -1,0 +1,218 @@
+{
+  "schema_version": 2,
+  "snapshot_at_utc": "2026-10-14T14:55:53.933688+00:00",
+  "kind": "Vendored source snapshot with reviewed portability and private-configuration patches; no original checkout is required at runtime.",
+  "source_repositories": {
+    "vwe": {
+      "description": "Original workflow source (private development input)"
+    },
+    "platform": {
+      "description": "Original authentication source (private development input)"
+    }
+  },
+  "included_files": [
+    {
+      "path": "vendor/.agents/skills/use-m365-workflows/AUTH_REQUIREMENTS.md",
+      "source": ".agents/skills/use-m365-workflows/AUTH_REQUIREMENTS.md",
+      "source_group": "vwe",
+      "sha256": "1b4755485f53e3dd827bfeb7e351f51fc17eec5673f6f6dbb82eaf5af4beb0e2",
+      "bytes": 4255,
+      "upstream_sha256": "d774af0f051d88b134c939ab52c035994c7b9a4ed3c824080f9948a2c7133ebd",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/.agents/skills/use-m365-workflows/LIVE_VALIDATION.md",
+      "source": ".agents/skills/use-m365-workflows/LIVE_VALIDATION.md",
+      "source_group": "vwe",
+      "sha256": "d4d13639ccbe82ab0e8066dbdeccac25a963318035f9f39786092d553c8d6cb0",
+      "bytes": 4465,
+      "upstream_sha256": "74e766f178ac7122d0b8460ee4d467264b2bbe9bc979bc9d707d33119191eb6c",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/.agents/skills/use-m365-workflows/SKILL.md",
+      "source": ".agents/skills/use-m365-workflows/SKILL.md",
+      "source_group": "vwe",
+      "sha256": "2fb9c112cb8e11a695933b5b059a426ab39cb787582e92db21ee1dbae1b38e18",
+      "bytes": 5143,
+      "upstream_sha256": "2fb9c112cb8e11a695933b5b059a426ab39cb787582e92db21ee1dbae1b38e18",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/.agents/skills/use-m365-workflows/tools/m365_workflows.py",
+      "source": ".agents/skills/use-m365-workflows/tools/m365_workflows.py",
+      "source_group": "vwe",
+      "sha256": "5ada4b9616643b9f040f3b99867320aca7f7d09728383256b91e88339902274b",
+      "bytes": 45416,
+      "upstream_sha256": "f2132683c0b8695ac92844081f6b0d77959d10d8d5de24add1d4332fa92cf624",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/lib/auth_manager.py",
+      "source": "lib/auth_manager.py",
+      "source_group": "vwe",
+      "sha256": "a5f3fc82c0a73ebe6b90b8b6c1732a6a94bc48d2eef565ae91f0cd2ac5931ebb",
+      "bytes": 12561,
+      "upstream_sha256": "88c482a13f667cad8cf819fa75a9837e341a5c1941e9ee46fdefeb5a28255b67",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/lib/__init__.py",
+      "source": "lib/__init__.py",
+      "source_group": "vwe",
+      "sha256": "25a947501d76e6a4a0772bea0d1220ffec14fbee48baf00c51da513b742283ad",
+      "bytes": 63,
+      "upstream_sha256": "25a947501d76e6a4a0772bea0d1220ffec14fbee48baf00c51da513b742283ad",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/__init__.py",
+      "source": "haal_platform/auth/__init__.py",
+      "source_group": "platform",
+      "sha256": "4aa901945625b26aed0e8190e41ed532079a3abe5987a9c8269fccf01fb0e17b",
+      "bytes": 930,
+      "upstream_sha256": "4aa901945625b26aed0e8190e41ed532079a3abe5987a9c8269fccf01fb0e17b",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/authenticator.py",
+      "source": "haal_platform/auth/authenticator.py",
+      "source_group": "platform",
+      "sha256": "7b4adfc92bb8f3ff339f16979eb56ea77fa24e2423cc9e065d31c931a6a45f47",
+      "bytes": 21871,
+      "upstream_sha256": "7b4adfc92bb8f3ff339f16979eb56ea77fa24e2423cc9e065d31c931a6a45f47",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/cdp_chrome.py",
+      "source": "haal_platform/auth/cdp_chrome.py",
+      "source_group": "platform",
+      "sha256": "adc1168eb0a55bde1a60b90a3f9a8d49760939a87b9f192e6b694fdc57daf6f0",
+      "bytes": 13796,
+      "upstream_sha256": "31714e2a78a5fa59d1af55793dcf26a0a6485970774f7dea6a01828fd6c21b92",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/haal_platform/auth/chrome_cookies.py",
+      "source": "haal_platform/auth/chrome_cookies.py",
+      "source_group": "platform",
+      "sha256": "b75854b344da32c82fb29a491d59e3b9e174f0ccb22e384ee7d3b53a0daf0dc9",
+      "bytes": 15820,
+      "upstream_sha256": "b75854b344da32c82fb29a491d59e3b9e174f0ccb22e384ee7d3b53a0daf0dc9",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/config.py",
+      "source": "haal_platform/auth/config.py",
+      "source_group": "platform",
+      "sha256": "88aef77bbcbd37f5b31521ab8221300ffcf8c117d0b2b0b1943a4880bce4ddd3",
+      "bytes": 8245,
+      "upstream_sha256": "862456de91e182d32837e1272dc09dd0903ceb91e354b5e85b474726a5a07eca",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/haal_platform/auth/encryption.py",
+      "source": "haal_platform/auth/encryption.py",
+      "source_group": "platform",
+      "sha256": "c54d4fd9a9a02f5e0561014d0a9d063d124c7e4210fb11faed6c7d316d22c872",
+      "bytes": 11365,
+      "upstream_sha256": "c54d4fd9a9a02f5e0561014d0a9d063d124c7e4210fb11faed6c7d316d22c872",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/factory.py",
+      "source": "haal_platform/auth/factory.py",
+      "source_group": "platform",
+      "sha256": "5b58e385df40a292f1bcd1b1d33bc6303b176dd4b3ce43b039dc71f7271171ea",
+      "bytes": 2898,
+      "upstream_sha256": "5b58e385df40a292f1bcd1b1d33bc6303b176dd4b3ce43b039dc71f7271171ea",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/microsoft_resources.py",
+      "source": "haal_platform/auth/microsoft_resources.py",
+      "source_group": "platform",
+      "sha256": "abfea8ee87253747a98181b1bf111bac4d477e059ac48b00ca580824f5468c82",
+      "bytes": 4764,
+      "upstream_sha256": "b58af67f1e6a550776d4e12a16e22acd0ed25e43adfdbf46aefafbf9315a3905",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/haal_platform/auth/providers/__init__.py",
+      "source": "haal_platform/auth/providers/__init__.py",
+      "source_group": "platform",
+      "sha256": "bc043fb0108ca878d08a4058b006ca19f64b3466e22f156040e2b4fc86ad76e8",
+      "bytes": 517,
+      "upstream_sha256": "bc043fb0108ca878d08a4058b006ca19f64b3466e22f156040e2b4fc86ad76e8",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/providers/aws_provider.py",
+      "source": "haal_platform/auth/providers/aws_provider.py",
+      "source_group": "platform",
+      "sha256": "08e86583000790520b314194d1be86686679c541d8ced0f04f57b5ad2e8c5b45",
+      "bytes": 9223,
+      "upstream_sha256": "08e86583000790520b314194d1be86686679c541d8ced0f04f57b5ad2e8c5b45",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/providers/base.py",
+      "source": "haal_platform/auth/providers/base.py",
+      "source_group": "platform",
+      "sha256": "349a3e00605030289f32fc402c968e9d58bfd143ca106e3fd80998e3f63291d9",
+      "bytes": 2575,
+      "upstream_sha256": "349a3e00605030289f32fc402c968e9d58bfd143ca106e3fd80998e3f63291d9",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/auth/providers/bearer_provider.py",
+      "source": "haal_platform/auth/providers/bearer_provider.py",
+      "source_group": "platform",
+      "sha256": "4d0d3e036ef9ec50a1512dccc8033e820feff594d1bff136ebe59b5f089dc6aa",
+      "bytes": 40601,
+      "upstream_sha256": "c7bc2e64d7e8ff504a8edba2ef65973bb6bf20a958a0e405af0ab4927657268a",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/haal_platform/auth/providers/cookie_provider.py",
+      "source": "haal_platform/auth/providers/cookie_provider.py",
+      "source_group": "platform",
+      "sha256": "a4d5e2db370eeb436f488e352541bccc39e024cad9bdc10ca4f040e65011a25f",
+      "bytes": 14518,
+      "upstream_sha256": "9bc3079b2c45c8795111651edb3cd57c2e6387ef8fbd6afb95f266b51b8ed456",
+      "portability_modified": true
+    },
+    {
+      "path": "vendor/haal_platform/auth/providers/github_provider.py",
+      "source": "haal_platform/auth/providers/github_provider.py",
+      "source_group": "platform",
+      "sha256": "419e5ddc43e19d04c23cff845f273af2355827f51d1f87bbaf5f2480f9449d87",
+      "bytes": 7466,
+      "upstream_sha256": "419e5ddc43e19d04c23cff845f273af2355827f51d1f87bbaf5f2480f9449d87",
+      "portability_modified": false
+    },
+    {
+      "path": "vendor/haal_platform/__init__.py",
+      "source": "haal_platform/__init__.py",
+      "source_group": "platform",
+      "sha256": "d2086a93c5f31bd90b162557ca46f80ebc011320b12a1bc3f0b8a58afc704a7b",
+      "bytes": 80,
+      "upstream_sha256": "d2086a93c5f31bd90b162557ca46f80ebc011320b12a1bc3f0b8a58afc704a7b",
+      "portability_modified": false
+    }
+  ],
+  "licenses": {
+    "vwe": "No LICENSE, COPYING, or NOTICE file found in source worktree.",
+    "platform": "No LICENSE, COPYING, or NOTICE file found in source worktree."
+  },
+  "credentials_included": false,
+  "runtime_data_included": false,
+  "portability_review_date": "2026-11-18",
+  "portability_changes": [
+    "Remove deployment-specific company and account details from distributable files.",
+    "Read tenant and service URLs from environment or private configuration; guard new acquisition before altering saved credentials.",
+    "Limit cookie capture to configured service hosts.",
+    "Refresh packaged hashes only for this reviewed patch set. Original source provenance is retained privately.",
+    "Use a neutral haal-platform checkout name for the standalone fallback; retain HAAL_PLATFORM_SRC override."
+  ]
+}
